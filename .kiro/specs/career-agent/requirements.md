@@ -558,6 +558,7 @@ The product's defining promise is trust: user files never leave the device, and 
 6. WHEN generating a CV, THE Output_Engine SHALL ask the user for the target country or region and apply that locale's date format, page-length norm, currency and number format, and section naming, allowing the user to override any individual convention.
 7. WHEN generating a CV, THE Output_Engine SHALL default locale-driven personal-data fields including photo, age, and marital status to the privacy-preserving option and SHALL include such a field only on explicit user opt-in.
 8. THE Career_Agent SHALL load all user-facing text from external locale resource files rather than from hardcoded strings.
+9. THE language-selection screen SHALL, alongside the language choice, briefly explain what Career_Agent is — a local-first career assistant that builds an evidence-backed profile from the user's own documents, suggests matching roles, coaches STAR interview answers, and generates tailored CVs — and SHALL state that the user's files stay on the device. The explanation SHALL be shown in the language currently highlighted in the selector, without applying that language until the user confirms it.
 
 ### Requirement 42: Privacy, Accuracy, and Accessibility
 

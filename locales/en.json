@@ -38,6 +38,16 @@
     "confirm": "Confirm",
     "change": "Change language",
     "applied": "Session language set to {{language}}.",
+    "about": {
+      "tagline": "A local-first career assistant that runs in your browser, on your own computer.",
+      "summary": "Career Agent turns your CVs, certificates and LinkedIn export into an evidence-backed professional profile, and helps you prepare for your next role.",
+      "pointsHeading": "With it you can",
+      "point1": "Build a skill map where every skill is linked to the document it came from.",
+      "point2": "Discover roles that match your skills and see the gaps.",
+      "point3": "Practise interview answers with the STAR method (Situation, Task, Action, Result).",
+      "point4": "Generate tailored CVs in Markdown, PDF and Word, with nothing invented.",
+      "privacy": "Your files stay on your device — there is no backend server. If you connect an AI provider, only a small, redacted piece of text is sent to it. With a local AI model, nothing leaves your computer."
+    },
     "names": {
       "en": "English",
       "pt-BR": "Português (Brasil)"

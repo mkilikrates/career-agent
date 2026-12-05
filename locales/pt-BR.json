@@ -38,6 +38,16 @@
     "confirm": "Confirmar",
     "change": "Alterar idioma",
     "applied": "Idioma da sessão definido como {{language}}.",
+    "about": {
+      "tagline": "Um assistente de carreira local que roda no seu navegador, no seu próprio computador.",
+      "summary": "O Agente de Carreira transforma seus currículos, certificados e a exportação do LinkedIn em um perfil profissional baseado em evidências e ajuda você a se preparar para a próxima vaga.",
+      "pointsHeading": "Com ele você pode",
+      "point1": "Montar um mapa de competências em que cada competência está ligada ao documento de onde veio.",
+      "point2": "Descobrir funções compatíveis com as suas competências e ver as lacunas.",
+      "point3": "Praticar respostas de entrevista com o método STAR (Situação, Tarefa, Ação, Resultado).",
+      "point4": "Gerar currículos sob medida em Markdown, PDF e Word, sem nada inventado.",
+      "privacy": "Seus arquivos ficam no seu dispositivo — não há servidor de backend. Se você conectar um provedor de IA, apenas um pequeno trecho de texto, com dados sensíveis removidos, é enviado a ele. Com um modelo de IA local, nada sai do seu computador."
+    },
     "names": {
       "en": "English",
       "pt-BR": "Português (Brasil)"

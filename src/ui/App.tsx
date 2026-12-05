@@ -58,6 +58,7 @@ import { OutputScreen } from './OutputScreen';
 import { MemoryScreen } from './MemoryScreen';
 import { SourceTraceInspector } from './SourceTraceInspector';
 import { WelcomePage } from './WelcomePage';
+import { AboutCareerAgent } from './AboutCareerAgent';
 import { ResumeScreen } from './ResumeScreen';
 import { createCareerAgentRuntime, type CareerAgentRuntime } from './runtime';
 import { SESSION_STATE_PATH } from './phase-wizard-controller';
@@ -576,7 +577,10 @@ export default function App() {
     return (
       <ResponsiveContainer>
         <main>
-          <h1>{t('language.settingsHeading')}</h1>
+          <h1>{t('app.title')}</h1>
+          {/* What Career Agent is (R41.9), shown in the highlighted language. */}
+          <AboutCareerAgent t={i18n.getFixedT(pending)} lang={pending} />
+          <h2>{t('language.settingsHeading')}</h2>
           <p>{t('language.detectedPrompt', { language: detectedName })}</p>
           <Select
             label={t('language.choosePrompt')}

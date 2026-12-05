@@ -219,6 +219,8 @@ Transcription models are far smaller than chat models and run comfortably on mos
 
 ### Welcome page & resume screen
 
+Before anything else, Career Agent asks you to confirm your **language**. That screen also gives a short explanation of what Career Agent is and does, shown in the language you highlight, so you can read it before confirming.
+
 The first time you open Career Agent you see a **Welcome page** — a quick 5-step pipeline overview explaining how the process works, plus a privacy callout reminding you that your data stays on your device.
 
 If you've used the app before, you'll land on a **Resume screen** instead. It shows the state of your last session, any outstanding items, and lets you **Continue** where you left off or **Start fresh**.

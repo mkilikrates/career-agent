@@ -752,6 +752,8 @@ The harness extracts every factual claim from a generated output and applies a *
 
 ### UI Shell (React + Vite static SPA)
 
+**Language screen (R41.2, R41.9).** The first view shows the app name, a short `AboutCareerAgent` block (tagline, summary, four capabilities, privacy note; strings under `language.about.*`), then the language selector and Confirm. `App` passes `AboutCareerAgent` the translator `i18n.getFixedT(pending)`, so the explanation follows the highlighted language; the Session Language is still applied and persisted only on Confirm.
+
 The shell is a React + Vite static single-page app built around a **`PhaseWizard`** view and a framework-agnostic **`PhaseWizardController`** that owns navigation and persistence. Each phase has a dedicated screen (R48.1):
 
 - **ProviderSetup** — select chat and STT providers per-capability (R44); keyed cloud key entry + validation (R4, R45) or keyless Local Provider config (base URL, chat model, STT model) via `local-config` (R43); privacy statement reflects cloud vs fully-offline local (R1.4, R1.5).

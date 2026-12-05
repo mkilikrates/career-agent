@@ -219,6 +219,8 @@ Modelos de transcrição são bem menores que os de chat e rodam confortavelment
 
 ### Página de boas-vindas e tela de retomada
 
+Antes de tudo, o Agente de Carreira pede que você confirme o **idioma**. Essa tela também traz uma breve explicação do que é e faz o Agente de Carreira, exibida no idioma que você destacar, para que você possa lê-la antes de confirmar.
+
 Na primeira vez que você abrir o Agente de Carreira, verá uma **Página de boas-vindas** — uma visão rápida do pipeline de 5 etapas explicando como o processo funciona, além de um aviso de privacidade lembrando que seus dados ficam no seu dispositivo.
 
 Se você já usou o app antes, verá uma **Tela de retomada**. Ela mostra o estado da sua última sessão, os itens pendentes, e permite **Continuar** de onde parou ou **Começar do zero**.

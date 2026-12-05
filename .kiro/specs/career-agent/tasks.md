@@ -1240,3 +1240,10 @@ These tasks were added after the original plan. Section 30 records work already 
   - [x] 47.5 Auto-generate skill map on confirm/manual-add in AI-only mode
     - In `SkillMapScreen`, when `assistMode === 'ai-only'`: (a) `handleConfirmExtraction` auto-generates the skill map immediately after the user confirms the AI extraction — no separate "Generate" button needed; (b) `handleAddManual` auto-regenerates to include new manual skills; (c) the "Generate Skill Map" button is hidden in AI-only mode since the map builds automatically on user actions. The user retains full ownership: they review/deselect items, add manual skills, and every action immediately reflects in the map.
     - _Requirements: 60.5, 60.11_
+- [x] 48. Explain what Career Agent is on the language-selection screen (R41.9)
+  - [x] 48.1 Add `language.about.*` strings to `locales/en.json` and `locales/pt-BR.json`
+    - _Requirements: 41.8, 41.9_
+  - [x] 48.2 `AboutCareerAgent` component rendered on the language screen in the highlighted language
+    - _Requirements: 41.2, 41.9_
+  - [x] 48.3 Tests, user guide (en + pt-BR), CHANGELOG, version
+    - _Requirements: 41.9_

@@ -5,6 +5,18 @@ All notable changes to Career Agent are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.9.0] — 2026-10-04
+
+### Added
+
+- **The language-selection screen now explains what Career Agent is (R41.9)** —
+  below the app name, a short block describes the project (a local-first career
+  assistant that turns your CVs, certificates and LinkedIn export into an
+  evidence-backed profile, finds matching roles, coaches STAR interview answers
+  and generates tailored CVs) and states that your files stay on your device.
+  It is shown in the language highlighted in the selector, in English or
+  Brazilian Portuguese; the language is still applied only on Confirm.
+
 ## [0.8.2] — 2026-10-04
 
 ### Fixed
